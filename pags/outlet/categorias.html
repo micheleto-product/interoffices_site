@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Landing Page</title>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <img class="menu-logo" src="img/menu/InterOfficeslogo.png">
+        <li class="menu-icon" onclick="toggleMenu()">&#9776;<a href="#">Produtos</a></li>
+        <li class="menu-pag"><a href="">Combos</a></li>
+        <li class="menu-pag"><a href="https://interoffices-43595415.hubspotpagebuilder.com/interoffices-m%C3%B3veis-para-escrit%C3%B3rio-cadeiras-arm%C3%A1rios-e-gavetas">Outlet</a></li>
+        <li class="menu-pag"><a href="pags/aplicacoes/blog.html">Aplicações</a></li>
+        <img src="img/menu/lupa.png" width="2%" class="menu-imagem">
+        <img src="img/menu/carrinho.png" width="2%" class="menu-imagem">
+        <img src="img/menu/like.png" width="2%" class="menu-imagem">
+      </ul>
+    </nav>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <ul class="sub-menu-produtos">
+      <h2 class="produtos"> Produtos </h2>
+      <li class="expandable1"><a href="pags/produtos/moveis-de-aco/moveis-de-aco.html">Móveis de aço</a>
+        <ul class="sub-menu">
+          <li><a href="pags/produtos/moveis-de-aco/armarios.html">Armários</a></li>
+          <li><a href="pags/produtos/moveis-de-aco/roupeiros.html">Roupeiros</a></li>
+          <li><a href="pags/produtos/moveis-de-aco/estantes.html">Estantes</a></li>
+          <li><a href="pags/produtos/moveis-de-aco/arquivos.html">Arquivos</a></li>
+          <li><a href="pags/produtos/moveis-de-aco/projetos.html">Projetos</a></li>
+        </ul>
+      </li>
+      <li class="expandable2"><a href="pags/produtos/moveis-de-madeira/moveis-de-madeira.html">Móveis de madeira</a>
+        <ul class="sub-menu">
+          <li><a href="pags/produtos/moveis-de-madeira/mesas.html">Mesas</a></li>
+          <li><a href="pags/produtos/moveis-de-madeira/sistemas-de-trabalho.html">Sistemas de trabalho</a></li>
+          <li><a href="pags/produtos/moveis-de-madeira/telemarketing.html">Telemarketing</a></li>
+          <li><a href="pags/produtos/moveis-de-madeira/balcões-recepção.html">Balcões Recepção</a></li>
+          <li><a href="pags/produtos/moveis-de-madeira/armazenamento.html">Armazenamento</a></li>
+        </ul>
+      </li>
+      <li class="expandable3"><a href="pags/produtos/moveis-estofados/moveis-estofados.html">Móveis estofados</a>
+        <ul class="sub-menu">
+          <li><a href="pags/produtos/moveis-estofados/poltronas.html">Poltronas</a></li>
+          <li><a href="pags/produtos/moveis-estofados/cadeiras.html">Cadeiras</a></li>
+          <li><a href="pags/produtos/moveis-estofados/banquetas.html">Banquetas</a></li>
+          <li><a href="pags/produtos/moveis-estofados/sofas.html">Sofás</a></li>
+        </ul>
+      </li>
+    </ul>
+  </aside>
+  
+<!----------------------------------------------------- ... BODY ... ----------------------------------------------------------------->
+
+<section class="arquitetura-de-produtos">
+  <p><a href="#">Home/</a><a href="#">Produtos/</a><a href="#">Móveis Estofados/</a><a href="#">Poltronas</a></p>
+</section>
+
+<section class="hero">
+  <div class="hero-image">  
+    <img src="img/produtos/armario-linha-ita.png" width="60%">
+  </div>
+  <div class="hero-content">
+    <h1 class="bold-title">Outlet de Móveis - <br> Qualidade e Economia!</h1>
+    <br> <br>
+    <p class="text-home"><strong>Preços Imbatíveis:</strong> Móveis de alta qualidade sem esvaziar sua carteira.</p>
+    <br>
+    <p class="text-home"><strong>Variedade Sem Igual:</strong> Uma ampla seleção para todos os tipos de espaços.</p>
+    <br>
+    <p class="text-home"><strong>Qualidade Garantida:</strong> Móveis duráveis e confiáveis.</p>
+    <br>
+    <p class="text-home"><strong>Entrega em Todo o Brasil:</strong> Não importa onde você esteja, entregamos para todo o país.</p>
+    <br>
+    <p class="text-home"><strong>Assistência Personalizada:</strong> Nossa equipe está pronta para ajudar você a fazer as escolhas certas.</p>
+      
+      
+      
+      
+      
+      </p>
+  </div>
+  
+</section>
+
+  <section>
+    <h2 class="h1-title">Categorias</h2>
+  </section>
+
+<section>
+  <div class="categories">
+    <select id="category">
+        <option value="todos">Todos os produtos</option>
+        <option value="operacionais">Operacionais</option>
+        <option value="Diretivas">Diretivas</option>
+        <option value="livros">Especiais</option>
+        <option value="livros">Universitária</option>
+        <option value="livros">Coletividade</option>
+        <option value="livros">Auditório</option>
+    </select>
+</div>
+
+<div class="category-buttons">
+    <button class="category-button" data-category="todos">Todos</button>
+    <button class="category-button" data-category="Operacionais">Operacionais</button>
+    <button class="category-button" data-category="Diretivas">Diretivas</button>
+    <button class="category-button" data-category="Especiais">Especiais</button>
+    <button class="category-button" data-category="Universitária">Universitária</button>
+    <button class="category-button" data-category="Coletividade">Coletividade</button>
+    <button class="category-button" data-category="Auditório">Auditório</button>
+</div>
+
+<div class="product-grid">  
+  <div class="product Operacionais">
+    <a href="roots/01-armário-alto-master.html">
+    <img src="img/produtos/armario-alto-master.png" class="product-img">
+    <h4 class="text-product">Armário Alto Master</h4></a>
+  </div>
+
+    <div class="product Diretivas">
+      <a href="roots/02-armário-baixo-master.html">
+      <img src="img/produtos/armario-baixo-master.png" class="product-img">
+      <h4 class="text-product">Armário baixo Master</h4></a>
+    </div>
+
+    <div class="product Diretivas">
+      <a href="roots/03-gaveteiro-volante.html">
+      <img src="img/produtos/gaveteiro-volante-com-volante.png" class="product-img">
+      <h4 class="text-product">Gaveteiro Volante</h4></a>
+    </div>
+
+    <div class="product Especiais">
+      <a href="roots/04-mesa-redonda-em-vidro.html">
+      <img src="img/produtos/mesa-redonda-em-vidro.png" class="product-img">
+      <h4 class="text-product">Mesa Redonda</h4></a>
+    </div>
+
+    <div class="product Universitária">
+      <a href="roots/05-gaveteiro-volante-azul.html">
+      <img src="img/produtos/gaveteiro-volante-com-3-gavetas.png" class="product-img">
+      <h4 class="text-product">Gaveteiro Volante</h4></a>
+    </div>
+
+    <div class="product Coletividade">
+      <a href="roots/06-plataforma-de-trabalho.html">
+      <img src="img/produtos/plataforma-de-trabalho.png" class="product-img">
+      <h4 class="text-product">Plataforma de trabalho</h4></a>
+    </div>
+
+    <div class="product Coletividade">
+      <a href="roots/07-armário-linha-ita.html">
+      <img src="img/produtos/armario-linha-ita.png" class="product-img">
+      <h4 class="text-product">Armário Alto - Linha ITA</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/08-armário-credenza.html">
+      <img src="img/produtos/armario-baixo-crendenza.png" class="product-img">
+      <h4 class="text-product">Armário Baixo Crendenza</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/09-estante-executiva-master.html">
+      <img src="img/produtos/estante-executiva-master-acabamento.png" class="product-img">
+      <h4 class="text-product">Estante Executiva</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/10-arquivo-c-04-gavetas.html">
+      <img src="img/produtos/estante-executiva-master-acabamento.png" class="product-img">
+      <h4 class="text-product">Arquivo c 4 gavetas</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/10-arquivo-c-04-gavetas.html">
+      <img src="img/produtos/arquivo-c-4-gavetas-melaminico.png" class="product-img">
+      <h4 class="text-product">Arquivo c 4 gavetas</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/11-poltrona-fixa-sem-braco.html">
+      <img src="img/produtos/poltrona-fixa-sem-bracos.png" class="product-img">
+      <h4 class="text-product">Poltrona Fixa sem braços</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/12-poltrona-fixa-com-braco.html">
+      <img src="img/produtos/poltrona-fixa-com-bracos-epoxi-preto.png" class="product-img">
+      <h4 class="text-product">Poltrona Fixa com braços</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/13-poltrona-fixa-com-braco-2.html">
+      <img src="img/produtos/poltrona-fixa-com-bracos-e-encosto-mesh.png" class="product-img">
+      <h4 class="text-product">Poltrona Fixa com braços</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/14-poltrona-interlocutor.html">
+      <img src="img/produtos/Poltrona-interlocutor.png" class="product-img">
+      <h4 class="text-product">Poltrona Interlocutor</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/15-cadeira-fixa.html">
+      <img src="img/produtos/cadeira-fixa-para-armazenamento-vertical2.png" class="product-img">
+      <h4 class="text-product">Cadeira Fixa</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/16-poltrona-diretor.html">
+      <img src="img/produtos/poltrona-diretor-castell.png" class="product-img">
+      <h4 class="text-product">Poltrona Diretor</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/17-poltrona-giratoria-diretor.html">
+      <img src="img/produtos/poltrona-giratoria-diretor.png" class="product-img">
+      <h4 class="text-product">Poltrona Giratória Diretor</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/18-poltrona-giratoria-presidente.html">
+      <img src="img/produtos/poltrona-giratoria-presidente.png" class="product-img">
+      <h4 class="text-product">Poltrona Giratória Presidente</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/19-cadeira-fixa-para-armazenamento - Copia.html">
+      <img src="img/produtos/cadeira-fixa-para-armazenamento-vertical.png" class="product-img">
+      <h4 class="text-product">Cadeira Fixa para armazenamento</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/20-cadeira-fixa-universitaria - Copia.html">
+      <img src="img/produtos/cadeira-fixa-universitaria.png" class="product-img">
+      <h4 class="text-product">Cadeira Fixa Universitária</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/21-estante-de-aco - Copia.html">
+      <img src="img/produtos/estante-de-aco.png" class="product-img">
+      <h4 class="text-product">Estante de aço</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/22-cadeira-fixa-para-armazenamento - Copia.html">
+      <img src="img/produtos/cadeira-fixa-para-armazenamento.png" class="product-img">
+      <h4 class="text-product">Cadeira Fixa para armazenamento</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/23-cadeira-fixa-confeccionada - Copia.html">
+      <img src="img/produtos/cadeira-fixa-confeccionada.png" class="product-img">
+      <h4 class="text-product">Cadeira Fixa Confeccionada</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/24-poltrona-fixa-com-bracos-cromados - Copia.html">
+      <img src="img/produtos/Poltrona-fixa-com-braços-cromados.png" class="product-img">
+      <h4 class="text-product">Poltrona Fixa com braços cromadas</h4></a>
+    </div>
+
+    <div class="product Auditório">
+      <a href="roots/25-poltrona-semi-giratoria.html">
+      <img src="img/produtos/poltrona-semi-giratória.png" class="product-img">
+      <h4 class="text-product">Poltrona Semi giratória</h4></a>
+    </div>
+
+    
+    <!-- ... Outros produtos ... -->
+</div>
+</section>
+
+
+<!----------------------------------------------------- ... FOOTER ... ----------------------------------------------------------------->
+
+
+  
+  <footer>
+    <section>
+      <div class="whatsapp-button">
+        <a href="https://api.whatsapp.com/send?phone=11910725225" target="_blank">
+          <img src="img/whatsapp/whatsapp (2).png " alt="WhatsApp">
+        </a>
+      </div>
+    </section>
+    <div class="linha-vermelha">
+    </div>
+    <br>
+    <section class="boxes">
+      <div class="box">
+        <h2>INTER OFFICES</h2>
+        <br>
+        <p>Produtos</p>
+        <p>Sobre Nós</p>
+        <p>Blog</p>
+        <p>Contato</p>
+        <p>Loja</p>
+      </div>
+      <div class="box">
+        <h2>+ INFORMAÇÕES</h2>
+        <br>
+        <p>Dúvidas</p>
+        <p>Política de Privacidade</p>
+        <p>Assistência Técnica</p>
+      </div>
+      <div class="box">
+        <h2>FALE CONOSCO</h2>
+        <br>
+        <p>Telefone / WhatsApp</p>
+        <p><strong>Fone:</strong>(11) 5534-5522</p>
+        <p><strong>Whatsapp:</strong>(11) 99969-5522</p>
+        <p><strong>E-mail:</strong>contato@interoffices.com.br</p>
+        <p><strong>Endereço:</strong> Av. Santa Catarina, 991 - Vila 
+        Mascote, São Paulo - SP, 04378-300</p>
+        <section class="social-icons">
+          <a href="#" class="social-icon">
+            <img src="img/rodape/youtube (1).png" alt="youtube">
+          </a>
+          <a href="#" class="social-icon">
+            <img src="img/rodape/instagram (2).png" alt="Instagram">
+          </a>
+          <a href="#" class="social-icon">
+            <img src="img/rodape/linkedin (1).png" alt="LinkedIn">
+          </a>
+        </section>
+      </div>
+      <div class="box">
+        <h2>NEWSLETTER</h2>
+        <br>
+        <p>Receba nossas promoções, novidades e conteúdos por email</p>
+        <div class="email-box">
+        <input type="email" id="email-input" placeholder="Digite seu e-mail">
+        <button class="enviar-button">Enviar</button>
+        </div>
+      </div>
+    </section>
+    <div class="direitos-autorais">
+      <p>&copy;2023 Inter Offices - Móveis para escritório. Todos os direitos reservados. InterOffice</p>
+    </div>
+  </footer>
+
+  
+  
+  <script src="script/script.js"></script>
+</body>
+</html>

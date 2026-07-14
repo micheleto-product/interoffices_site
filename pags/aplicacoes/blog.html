@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Landing Page</title>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <img class="menu-logo" src="img/InterOfficeslogo.png">
+        <li class="menu-icon" onclick="toggleMenu()">&#9776;<a href="#">Produtos</a></li>
+        <li class="menu-pag"><a href="">Combos</a></li>
+        <li class="menu-pag"><a href="https://interoffices-43595415.hubspotpagebuilder.com/interoffices-m%C3%B3veis-para-escrit%C3%B3rio-cadeiras-arm%C3%A1rios-e-gavetas">Outlet</a></li>
+        <li class="menu-pag"><a href="">Aplicações</a></li>
+        <img src="img/lupa.png" width="2%" class="menu-imagem">
+        <img src="img/carrinho.png" width="2%" class="menu-imagem">
+        <img src="img/like.png" width="2%" class="menu-imagem">
+      </ul>
+    </nav>
+  </header>
+
+    <aside class="sidebar" id="sidebar">
+        <ul class="sub-menu-produtos">
+            <h2 class="produtos"> Produtos </h2>
+            <li class="expandable1"><a href="pags/produtos/moveis-de-aco/moveis-de-aco.html">Móveis de aço</a>
+                <ul class="sub-menu">
+                    <li><a href="#">Armários</a></li>
+                    <li><a href="#">Roupeiros</a></li>
+                    <li><a href="#">Estantes</a></li>
+                    <li><a href="#">Arquivos</a></li>
+                    <li><a href="#">Projetos</a></li>
+                </ul>
+            </li>
+            <li class="expandable2"><a href="pags/produtos/moveis-de-madeira/moveis-de-madeira.html">Móveis de madeira</a>
+                <ul class="sub-menu">
+                    <li><a href="#">Mesas</a></li>
+                    <li><a href="#">Sistemas de trabalho</a></li>
+                    <li><a href="#">Telemarketing</a></li>
+                    <li><a href="#">Balcões Recepção</a></li>
+                    <li><a href="#">Armazenamento</a></li>
+                </ul>
+            </li>
+            <li class="expandable3"><a href="pags/produtos/moveis-estofados/moveis-estofados.html">Móveis estofados</a>
+                <ul class="sub-menu">
+                    <li><a href="#">Poltronas</a></li>
+                    <li><a href="#">Cadeiras</a></li>
+                    <li><a href="#">Banquetas</a></li>
+                    <li><a href="#">Sofás</a></li>
+                </ul>
+            </li>
+        </ul>
+    </aside>
+
+    <section class="title">
+        <h1> Produtos para escritório </h1>
+        <img src="img/_Aplicações/banner-blog.png" width="70%"> 
+    </section>
+
+    <section>
+        <div class="categories">
+            <select id="category">
+                <option value="todos">Todos os produtos</option>
+                <option value="operacionais">Operacionais</option>
+                <option value="Diretivas">Diretivas</option>
+                <option value="livros">Especiais</option>
+                <option value="livros">Universitária</option>
+                <option value="livros">Coletividade</option>
+                <option value="livros">Auditório</option>
+            </select>
+        </div>
+
+        <div class="category-buttons">
+            <button class="category-button" data-category="todos">Todos</button>
+            <button class="category-button" data-category="Operacionais">Operacionais</button>
+            <button class="category-button" data-category="Diretivas">Diretivas</button>
+            <button class="category-button" data-category="Especiais">Especiais</button>
+            <button class="category-button" data-category="Universitária">Universitária</button>
+            <button class="category-button" data-category="Coletividade">Coletividade</button>
+            <button class="category-button" data-category="Auditório">Auditório</button>
+        </div>
+
+        <div class="product-grid">  
+        <div class="product Operacionais">
+            <img src="img/_Aplicações/blog-1.png" class="product-img">
+            <h4 class="text-product">Poltrona diretiva ou presidente </h4>
+            <p class="valor-product">Você merece uma poltrona diretiva ou presidente O conforto, design, ergonomia são as palavras chaves para uma poltrona diretiva ou presidente. Hoje no mercado existem ...</p>
+            <br>
+            <div class="publicity-destaques"> 
+                <a href="#" class="cta-button">Conheça mais</a> 
+            </div>
+        </div>
+
+        <div class="product Diretivas">
+            <img src="img/_Aplicações/blog-2.png" class="product-img">
+            <h4 class="text-product">Importância das cadeiras para escritório</h4>
+            <p class="valor-product">Boa parte do nosso tempo esta no ambiente de trabalho, assim a importância das cadeiras para escritório deve ser extrema. Ou seja, um item...</p>
+            <br>
+            <div class="publicity-destaques"> 
+                <a href="#" class="cta-button">Conheça mais</a> 
+            </div>
+        </div>
+
+        <div class="product Diretivas">
+            <img src="img/_Aplicações/blog-3.png" class="product-img">
+            <h4 class="text-product">Poltrona fixa interlocutor – Oferta IMPERDÍVEL da Semana</h4>
+            <p class="valor-product">Boa parte do nosso tempo esta no ambiente de trabalho, assim a importância das cadeiras para escritório deve ser extrema. Ou seja, um ...</p>
+            <br>
+            <div class="publicity-destaques"> 
+                <a href="#" class="cta-button">Conheça mais</a> 
+            </div>
+        </div>
+
+        <div class="product Especiais">
+            <img src="img/_Aplicações/blog-4.png" class="product-img">
+            <h4 class="text-product">Cadeira Gamer – Novidade na InterOffices</h4>
+            <p class="valor-product">A InterOffices, sempre atenta as novas tendências e ouvindo os seus consumidores, traz a nova linha de cadeiras desenvolvida ...</p>
+            <br>
+            <div class="publicity-destaques"> 
+                <a href="#" class="cta-button">Conheça mais</a> 
+            </div>
+        </div>
+
+        <div class="product Universitária">
+            <img src="img/_Aplicações/blog-5.png" class="product-img">
+            <h4 class="text-product">Cadeira – Oferta Imperdível da Semana</h4>
+            <p class="valor-product">Cadeira sempre útil e que combina com diversos ambientes por um preço inacreditável. De R$ 140,00 Por apenas R$ 70,00 Ligue agora mesmo (11) 5534-5522 ...</p>
+            <br>
+            <div class="publicity-destaques"> 
+                <a href="#" class="cta-button">Conheça mais</a> 
+            </div>
+        </div>
+
+        <div class="product Coletividade">
+            <img src="img/_Aplicações/blog-6.png" class="product-img">
+            <h4 class="text-product">Poltrona giratória Dixie – Oferta imperdível da semana!</h4>
+            <p class="valor-product">Móveis para escritório para todos os gostos e bolsos é o que a InterOffices oferece na promoção da semana e a peça única do dia é ...</p>
+            <br>
+            <div class="publicity-destaques"> 
+                <a href="#" class="cta-button">Conheça mais</a> 
+            </div>
+        </div>
+        
+        <div class="load-more-products"><center>Carregar</center></div>
+
+        <!-- ... Outros produtos ... -->
+    </section>
+    
+
+
+
+  
+    <footer>
+        <section>
+            <div class="whatsapp-button">
+                <a href="https://api.whatsapp.com/send?phone=11910725225" target="_blank">
+                    <img src="img/whatsapp/whatsapp (2).png " alt="WhatsApp">
+                </a>
+            </div>
+        </section>
+        <div class="linha-vermelha"></div>
+            <br>
+        <section class="boxes">
+            <div class="box">
+                <h2>INTER OFFICES</h2>
+                <br>
+                <p>Produtos</p>
+                <p>Sobre Nós</p>
+                <p>Blog</p>
+                <p>Contato</p>
+                <p>Loja</p>
+            </div>
+            <div class="box">
+                <h2>+ INFORMAÇÕES</h2>
+                <br>
+                <p>Dúvidas</p>
+                <p>Política de Privacidade</p>
+                <p>Assistência Técnica</p>
+            </div>
+            <div class="box">
+                <h2>FALE CONOSCO</h2>
+                <br>
+                <p>Telefone / WhatsApp</p>
+                <p><strong>Fone:</strong>(11) 5534-5522</p>
+                <p><strong>Whatsapp:</strong>(11) 99969-5522</p>
+                <p><strong>E-mail:</strong>contato@interoffices.com.br</p>
+                <p><strong>Endereço:</strong> Av. Santa Catarina, 991 - Vila 
+                Mascote, São Paulo - SP, 04378-300</p>
+                <section class="social-icons">
+                <a href="#" class="social-icon">
+                    <img src="img/icons/youtube (1).png" alt="youtube">
+                </a>
+                <a href="#" class="social-icon">
+                    <img src="img/icons/instagram (2).png" alt="Instagram">
+                </a>
+                <a href="#" class="social-icon">
+                    <img src="img/icons/linkedin (1).png" alt="LinkedIn">
+                </a>
+                </section>
+            </div>
+            <div class="box">
+                <h2>NEWSLETTER</h2>
+                <br>
+                <p>Receba nossas promoções, novidades e conteúdos por email</p>
+                <div class="email-box">
+                <input type="email" id="email-input" placeholder="Digite seu e-mail">
+                <button class="enviar-button">Enviar</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="direitos-autorais">
+            <p>&copy;2023 Inter Offices - Móveis para escritório. Todos os direitos reservados. InterOffice</p>
+        </div>
+    </footer>
+
+  
+  
+  <script src="js/script.js"></script>
+</body>
+</html>

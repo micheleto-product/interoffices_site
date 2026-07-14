@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Landing Page</title>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <img class="menu-logo" src="img/menu/InterOfficeslogo.png">
+        <li class="menu-icon" onclick="toggleMenu()">&#9776;<a href="#">Produtos</a></li>
+        <li class="menu-pag"><a href="">Combos</a></li>
+        <li class="menu-pag"><a href="https://interoffices-43595415.hubspotpagebuilder.com/interoffices-m%C3%B3veis-para-escrit%C3%B3rio-cadeiras-arm%C3%A1rios-e-gavetas">Outlet</a></li>
+        <li class="menu-pag"><a href="pags/aplicacoes/blog.html">Aplicações</a></li>
+        <img src="img/menu/lupa.png" width="2%" class="menu-imagem">
+        <img src="img/menu/carrinho.png" width="2%" class="menu-imagem">
+        <img src="img/menu/like.png" width="2%" class="menu-imagem">
+      </ul>
+    </nav>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <ul class="sub-menu-produtos">
+      <h2 class="produtos"> Produtos </h2>
+      <li class="expandable1"><a href="pags/produtos/moveis-de-aco/moveis-de-aco.html">Móveis de aço</a>
+        <ul class="sub-menu">
+          <li><a href="pags/produtos/moveis-de-aco/armarios.html">Armários</a></li>
+          <li><a href="pags/produtos/moveis-de-aco/roupeiros.html">Roupeiros</a></li>
+          <li><a href="pags/produtos/moveis-de-aco/estantes.html">Estantes</a></li>
+          <li><a href="pags/produtos/moveis-de-aco/arquivos.html">Arquivos</a></li>
+          <li><a href="pags/produtos/moveis-de-aco/projetos.html">Projetos</a></li>
+        </ul>
+      </li>
+      <li class="expandable2"><a href="pags/produtos/moveis-de-madeira/moveis-de-madeira.html">Móveis de madeira</a>
+        <ul class="sub-menu">
+          <li><a href="pags/produtos/moveis-de-madeira/mesas.html">Mesas</a></li>
+          <li><a href="pags/produtos/moveis-de-madeira/sistemas-de-trabalho.html">Sistemas de trabalho</a></li>
+          <li><a href="pags/produtos/moveis-de-madeira/telemarketing.html">Telemarketing</a></li>
+          <li><a href="pags/produtos/moveis-de-madeira/balcões-recepção.html">Balcões Recepção</a></li>
+          <li><a href="pags/produtos/moveis-de-madeira/armazenamento.html">Armazenamento</a></li>
+        </ul>
+      </li>
+      <li class="expandable3"><a href="pags/produtos/moveis-estofados/moveis-estofados.html">Móveis estofados</a>
+        <ul class="sub-menu">
+          <li><a href="pags/produtos/moveis-estofados/poltronas.html">Poltronas</a></li>
+          <li><a href="pags/produtos/moveis-estofados/cadeiras.html">Cadeiras</a></li>
+          <li><a href="pags/produtos/moveis-estofados/banquetas.html">Banquetas</a></li>
+          <li><a href="pags/produtos/moveis-estofados/sofas.html">Sofás</a></li>
+        </ul>
+      </li>
+    </ul>
+  </aside>
+  
+<!----------------------------------------------------- ... FOOTER ... ----------------------------------------------------------------->
+
+<section class="arquitetura-de-produtos">
+  <p><a href="#">Home/</a><a href="#">Produtos/</a><a href="#">Móveis Estofados/</a><a href="#">projetos</a></p>
+</section>
+
+<section class="hero">
+  <div class="hero-image">  
+    <img src="img/produtos-moveis-de-aco/cadeira-semi-giratoria.png" width="80%">
+  </div>
+  <div class="hero-content">
+    <h1 class="bold-title">Poltronas</h1>
+    <br> <br>
+    <p class="text-home">Descubra o Auge do Conforto com as Poltronas da InterOffices! Criadas para o seu relaxamento, cada poltrona oferece:</p>
+    <br> 
+    <p class="text-home"><strong>Elevado Conforto:</strong> Meticulosamente feitas com materiais de alta qualidade, garantindo a sua durabilidade. Permita que todas as tensões se desvaneçam, enquanto você se entrega a um merecido conforto ao trabalhar ou até em momentos de lazer.</p>
+    <br>
+    <p class="text-home"><strong>Versátil:</strong> Adicione um toque de estilo a qualquer ambiente, que estão disponíveis em uma paleta diferenciada de cores. Seja na sala de estar ou no quarto, elas se harmonizam perfeitamente.</p>
+    <br>
+    <p class="text-home"><strong>Aprimorada:</strong> Nossas poltronas oferecem apoios de braços ergonômicos e ajustes personalizáveis, proporcionando uma experiência meticulosamente adaptada á você!</p>
+  </div> 
+</section>
+
+  <section>
+    <h2 class="h1-title">Categorias</h2>
+  </section>
+
+<section>
+  <div class="categories">
+    <select id="category">
+        <option value="todos">Todos os produtos</option>
+        <option value="operacionais">Operacionais</option>
+        <option value="Diretivas">Diretivas</option>
+        <option value="livros">Especiais</option>
+        <option value="livros">Universitária</option>
+        <option value="livros">Coletividade</option>
+        <option value="livros">Auditório</option>
+    </select>
+</div>
+
+<div class="category-buttons">
+    <button class="category-button" data-category="todos">Todos</button>
+    <button class="category-button" data-category="Operacionais">Operacionais</button>
+    <button class="category-button" data-category="Diretivas">Diretivas</button>
+    <button class="category-button" data-category="Especiais">Especiais</button>
+    <button class="category-button" data-category="Universitária">Universitária</button>
+    <button class="category-button" data-category="Coletividade">Coletividade</button>
+    <button class="category-button" data-category="Auditório">Auditório</button>
+</div>
+
+<div class="product-grid">  
+  <div class="product Operacionais">
+    <img src="img/produtos-moveis-de-aco/cadeira-com-ajuste-rápido.png" class="product-img">
+    <h4 class="text-product">Sofá</h4>
+  </div>
+
+    <div class="product Diretivas">
+      <img src="img/produtos-moveis-de-aco/cadeira-diretiva.png" class="product-img">
+      <h4 class="text-product">Mesa de vidro</h4>
+    </div>
+
+    <div class="product Diretivas">
+      <img src="img/produtos-moveis-de-aco/cadeira-fixa-com-trapezio.png" class="product-img">
+      <h4 class="text-product">Cadeira Diretiva</h4>
+    </div>
+
+    <div class="product Especiais">
+      <img src="img/produtos-moveis-de-aco/cadeira-semi-giratoria.png" class="product-img">
+      <h4 class="text-product">Cadeira fixa com trapézio</h4>
+    </div>
+
+    <div class="product Universitária">
+      <img src="img/produtos-moveis-de-aco/poltrona-com-bracos.png" class="product-img">
+      <h4 class="text-product">Mesa Italy</h4>
+    </div>
+
+    <div class="product Coletividade">
+      <img src="img/produtos-moveis-de-aco/cadeira-com-ajuste-rápido.png" class="product-img">
+      <h4 class="text-product">Poltrona com braços</h4>
+    </div>
+
+    <div class="product Coletividade">
+      <img src="img/produtos-moveis-de-aco/cadeira-diretiva.png" class="product-img">
+      <h4 class="text-product">Cadeira com ajuste rápido</h4>
+    </div>
+
+    <div class="product Auditório">
+      <img src="img/produtos-moveis-de-aco/cadeira-fixa-com-trapezio.png" class="product-img">
+      <h4 class="text-product">Cadeira semi giratória</h4>
+    </div>
+    
+    <!-- ... Outros produtos ... -->
+</div>
+</section>
+
+
+<!----------------------------------------------------- ... FOOTER ... ----------------------------------------------------------------->
+
+  
+  <footer>
+    <section>
+      <div class="whatsapp-button">
+        <a href="https://api.whatsapp.com/send?phone=11910725225" target="_blank">
+          <img src="img/whatsapp/whatsapp (2).png " alt="WhatsApp">
+        </a>
+      </div>
+    </section>
+    <div class="linha-vermelha">
+    </div>
+    <br>
+    <section class="boxes">
+      <div class="box">
+        <h2>INTER OFFICES</h2>
+        <br>
+        <p>Produtos</p>
+        <p>Sobre Nós</p>
+        <p>Blog</p>
+        <p>Contato</p>
+        <p>Loja</p>
+      </div>
+      <div class="box">
+        <h2>+ INFORMAÇÕES</h2>
+        <br>
+        <p>Dúvidas</p>
+        <p>Política de Privacidade</p>
+        <p>Assistência Técnica</p>
+      </div>
+      <div class="box">
+        <h2>FALE CONOSCO</h2>
+        <br>
+        <p>Telefone / WhatsApp</p>
+        <p><strong>Fone:</strong>(11) 5534-5522</p>
+        <p><strong>Whatsapp:</strong>(11) 99969-5522</p>
+        <p><strong>E-mail:</strong>contato@interoffices.com.br</p>
+        <p><strong>Endereço:</strong> Av. Santa Catarina, 991 - Vila 
+        Mascote, São Paulo - SP, 04378-300</p>
+        <section class="social-icons">
+          <a href="#" class="social-icon">
+            <img src="img/rodape/youtube (1).png" alt="youtube">
+          </a>
+          <a href="#" class="social-icon">
+            <img src="img/rodape/instagram (2).png" alt="Instagram">
+          </a>
+          <a href="#" class="social-icon">
+            <img src="img/rodape/linkedin (1).png" alt="LinkedIn">
+          </a>
+        </section>
+      </div>
+      <div class="box">
+        <h2>NEWSLETTER</h2>
+        <br>
+        <p>Receba nossas promoções, novidades e conteúdos por email</p>
+        <div class="email-box">
+        <input type="email" id="email-input" placeholder="Digite seu e-mail">
+        <button class="enviar-button">Enviar</button>
+        </div>
+      </div>
+    </section>
+    <div class="direitos-autorais">
+      <p>&copy;2023 Inter Offices - Móveis para escritório. Todos os direitos reservados. InterOffice</p>
+    </div>
+  </footer>
+
+  
+  
+  <script src="script/script.js"></script>
+</body>
+</html>
